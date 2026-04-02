@@ -1,8 +1,11 @@
 import React from 'react'
+import Cotalok from './components/Cotalok'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <Cotalok/>
+    </div>
   )
 }
 
