@@ -1,9 +1,12 @@
-import React from 'react'
+import React from "react";
+import Hoome from "./components/Hoome";
 
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <div>
+      <Hoome />
+    </div>
+  );
+};
 
-export default App
+export default App;
